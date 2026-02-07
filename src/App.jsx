@@ -180,7 +180,7 @@ export default function App() {
   );
 
   const questionText3 = useInfiniteTypewriter(
-    "Happy Valentine’s Day, My Love #RGForever 💖",
+    "Happy Valentine’s Day, My Cupcake 💖",
     70,
     2000
   );
@@ -219,7 +219,7 @@ export default function App() {
               style={styles.yesBtn}
               onClick={() => setAccepted(true)}
             >
-              Yes 💖
+              Avunu 💖
             </button>
 
             <button
@@ -227,7 +227,7 @@ export default function App() {
               onMouseMove={moveNoButton}
               onTouchStart={moveNoButton}
             >
-              No 🙈
+              Chi 🙈
             </button>
           </div>
         </div>
